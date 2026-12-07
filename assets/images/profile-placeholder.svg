@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="480" viewBox="0 0 440 480" role="img" aria-labelledby="title description">
+  <title id="title">SUBARAM D profile image placeholder</title>
+  <desc id="description">Abstract navy and blue portrait placeholder with the initials SD. Replace with a personal photograph.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8faff"/>
+      <stop offset="1" stop-color="#b9caf0"/>
+    </linearGradient>
+    <linearGradient id="circle" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5074d2"/>
+      <stop offset="1" stop-color="#152a50"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="18" stdDeviation="17" flood-color="#203d78" flood-opacity=".2"/>
+    </filter>
+  </defs>
+  <rect width="440" height="480" rx="34" fill="url(#background)"/>
+  <circle cx="220" cy="218" r="160" fill="none" stroke="#fff" stroke-opacity=".62" stroke-width="1"/>
+  <circle cx="220" cy="218" r="137" fill="none" stroke="#416ce2" stroke-opacity=".2" stroke-width="1" stroke-dasharray="3 8"/>
+  <circle cx="350" cy="92" r="5" fill="#416ce2" fill-opacity=".72"/>
+  <circle cx="84" cy="330" r="4" fill="#fff" fill-opacity=".9"/>
+  <g filter="url(#shadow)">
+    <circle cx="220" cy="206" r="96" fill="url(#circle)"/>
+    <text x="220" y="229" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="63" font-weight="700" letter-spacing="-4" text-anchor="middle">SD</text>
+  </g>
+  <text x="220" y="372" fill="#132746" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="3" text-anchor="middle">PROFILE PHOTO</text>
+  <text x="220" y="397" fill="#51627e" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle">Replace this illustration with your portrait</text>
+</svg>
